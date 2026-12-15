@@ -1,0 +1,502 @@
+Property_ID,City,Locality,BHK,Size_sqft,Bathrooms,Furnishing,Parking,Lift,Security,Floor,Property_Age_Years,Rent
+P0001,Pune,Wagholi,3,1662,3,Unfurnished,No,Yes,No,8,3,21200
+P0002,Bengaluru,Electronic City,2,1185,3,Semi-furnished,Yes,Yes,Yes,13,21,24500
+P0003,Pune,Kothrud,4,2081,4,Furnished,Yes,Yes,Yes,8,4,53800
+P0004,Pune,Kharadi,2,952,3,Semi-furnished,Yes,Yes,Yes,5,5,32500
+P0005,Bengaluru,Electronic City,3,1615,4,Furnished,No,Yes,Yes,3,17,33300
+P0006,Hyderabad,Manikonda,3,1625,2,Semi-furnished,No,Yes,Yes,0,3,36200
+P0007,Chennai,Perungudi,2,1009,2,Semi-furnished,Yes,Yes,Yes,9,0,28100
+P0008,Hyderabad,Madhapur,3,1414,3,Unfurnished,Yes,Yes,Yes,2,14,35100
+P0009,Chennai,OMR,3,1470,3,Unfurnished,Yes,Yes,Yes,11,4,32100
+P0010,Hyderabad,Kondapur,2,1038,2,Unfurnished,Yes,Yes,Yes,5,3,24300
+P0011,Mumbai,Powai,2,1205,2,Furnished,No,Yes,Yes,1,2,55700
+P0012,Bengaluru,JP Nagar,2,1078,2,Unfurnished,No,Yes,No,10,11,26000
+P0013,Chennai,Velachery,1,671,1,Unfurnished,Yes,Yes,Yes,10,2,17400
+P0014,Hyderabad,Madhapur,2,884,3,Semi-furnished,Yes,No,Yes,7,20,30700
+P0015,Bengaluru,Yelahanka,3,1431,3,Semi-furnished,Yes,Yes,Yes,13,11,28800
+P0016,Pune,Hinjewadi,1,525,2,Unfurnished,No,Yes,Yes,11,18,17900
+P0017,Hyderabad,LB Nagar,2,934,3,Semi-furnished,Yes,No,No,15,8,20400
+P0018,Hyderabad,LB Nagar,2,971,2,Unfurnished,Yes,Yes,No,2,23,18500
+P0019,Mumbai,Navi Mumbai,2,1206,3,Furnished,No,Yes,Yes,11,19,38200
+P0020,Mumbai,Mira Road,1,856,1,Unfurnished,Yes,Yes,No,0,5,19700
+P0021,Pune,Kharadi,2,1030,3,Unfurnished,Yes,Yes,Yes,15,3,29400
+P0022,Pune,Kothrud,1,609,1,Semi-furnished,No,Yes,Yes,9,24,19800
+P0023,Bengaluru,Electronic City,2,1210,2,Unfurnished,No,Yes,Yes,2,16,19900
+P0024,Hyderabad,Uppal,4,2325,4,Furnished,No,Yes,No,13,0,39500
+P0025,Pune,Baner,2,1030,2,Semi-furnished,No,Yes,Yes,1,9,33600
+P0026,Chennai,Sholinganallur,2,1305,3,Unfurnished,No,No,Yes,14,1,26800
+P0027,Hyderabad,Miyapur,2,1020,3,Furnished,Yes,Yes,Yes,7,3,24300
+P0028,Hyderabad,Miyapur,1,706,1,Semi-furnished,Yes,Yes,Yes,11,22,15100
+P0029,Hyderabad,Kondapur,2,1301,1,Semi-furnished,Yes,Yes,Yes,14,13,27200
+P0030,Pune,Wakad,3,1340,2,Furnished,No,No,No,9,20,31500
+P0031,Pune,Kothrud,2,1068,1,Furnished,Yes,Yes,Yes,3,6,32100
+P0032,Bengaluru,Electronic City,2,865,2,Semi-furnished,Yes,Yes,Yes,3,7,25600
+P0033,Mumbai,Mulund,2,1102,2,Furnished,No,No,Yes,12,16,32400
+P0034,Pune,Hinjewadi,2,1027,2,Semi-furnished,Yes,Yes,Yes,8,24,25500
+P0035,Mumbai,Thane,2,1126,3,Furnished,No,Yes,Yes,0,2,36700
+P0036,Chennai,Velachery,2,1086,2,Furnished,No,Yes,Yes,2,24,28300
+P0037,Hyderabad,Uppal,2,1151,1,Furnished,No,Yes,No,13,19,20800
+P0038,Bengaluru,Hebbal,1,696,1,Furnished,Yes,Yes,No,2,14,25200
+P0039,Pune,Wagholi,2,1209,2,Semi-furnished,No,Yes,No,14,16,15700
+P0040,Chennai,Velachery,1,807,1,Furnished,Yes,Yes,Yes,0,7,25200
+P0041,Pune,Viman Nagar,4,2106,3,Unfurnished,No,Yes,No,0,17,40500
+P0042,Hyderabad,LB Nagar,1,565,2,Unfurnished,No,Yes,No,4,17,12000
+P0043,Hyderabad,Miyapur,2,894,1,Unfurnished,No,Yes,No,15,24,16800
+P0044,Pune,Pimple Saudagar,1,557,2,Unfurnished,Yes,Yes,Yes,1,22,15600
+P0045,Pune,Hinjewadi,2,1146,1,Furnished,Yes,Yes,Yes,0,1,31600
+P0046,Pune,Hadapsar,1,585,1,Furnished,Yes,No,Yes,13,14,20300
+P0047,Mumbai,Kandivali,2,1178,2,Semi-furnished,No,Yes,Yes,11,10,40300
+P0048,Hyderabad,Nizampet,2,1179,1,Semi-furnished,Yes,Yes,Yes,2,10,17600
+P0049,Chennai,Perungudi,1,614,1,Semi-furnished,Yes,Yes,Yes,9,18,20400
+P0050,Chennai,Perungudi,3,1677,3,Semi-furnished,Yes,Yes,Yes,12,19,36300
+P0051,Mumbai,Mulund,2,956,2,Unfurnished,No,Yes,Yes,0,1,31800
+P0052,Hyderabad,Kukatpally,2,1012,2,Unfurnished,No,Yes,No,11,22,21300
+P0053,Hyderabad,Madhapur,1,350,1,Furnished,No,Yes,Yes,12,17,18900
+P0054,Bengaluru,Rajajinagar,1,744,1,Semi-furnished,Yes,Yes,No,14,25,20300
+P0055,Pune,Pimple Saudagar,1,818,2,Semi-furnished,Yes,Yes,Yes,7,12,20500
+P0056,Hyderabad,Madhapur,1,462,2,Unfurnished,Yes,Yes,Yes,0,2,18000
+P0057,Pune,Pimple Saudagar,2,1019,2,Furnished,Yes,Yes,Yes,14,8,29200
+P0058,Bengaluru,Hebbal,3,1539,3,Furnished,Yes,No,Yes,9,12,40900
+P0059,Hyderabad,Kukatpally,3,1556,3,Unfurnished,Yes,Yes,Yes,9,24,26500
+P0060,Bengaluru,Electronic City,1,681,1,Semi-furnished,Yes,No,Yes,14,12,18600
+P0061,Mumbai,Kandivali,4,2064,4,Furnished,Yes,Yes,Yes,10,14,53900
+P0062,Mumbai,Thane,2,1268,3,Semi-furnished,Yes,Yes,Yes,8,20,30300
+P0063,Mumbai,Mulund,4,2161,4,Furnished,Yes,Yes,No,4,24,52000
+P0064,Hyderabad,Kukatpally,1,525,1,Semi-furnished,No,Yes,No,11,19,16100
+P0065,Hyderabad,Nizampet,2,997,2,Unfurnished,Yes,Yes,Yes,12,10,17600
+P0066,Chennai,Tambaram,3,1743,3,Furnished,Yes,Yes,Yes,1,7,27400
+P0067,Hyderabad,LB Nagar,2,870,1,Furnished,No,Yes,Yes,8,3,21400
+P0068,Mumbai,Mulund,2,1069,2,Furnished,Yes,Yes,Yes,1,1,39400
+P0069,Hyderabad,Gachibowli,2,1195,2,Semi-furnished,No,Yes,Yes,15,7,33800
+P0070,Hyderabad,Ameerpet,3,1487,3,Semi-furnished,Yes,Yes,Yes,13,6,32200
+P0071,Hyderabad,Gachibowli,2,1100,3,Furnished,No,Yes,Yes,15,25,33100
+P0072,Pune,Wagholi,3,1492,4,Semi-furnished,Yes,Yes,No,12,13,23200
+P0073,Hyderabad,Nizampet,1,556,2,Unfurnished,Yes,Yes,Yes,12,8,13800
+P0074,Hyderabad,LB Nagar,1,532,1,Unfurnished,Yes,Yes,Yes,2,0,14400
+P0075,Mumbai,Thane,2,904,1,Unfurnished,Yes,No,No,8,6,29400
+P0076,Hyderabad,Nizampet,2,1225,2,Unfurnished,No,Yes,Yes,13,18,18600
+P0077,Hyderabad,Gachibowli,3,1568,2,Unfurnished,Yes,Yes,Yes,7,6,42700
+P0078,Chennai,Perungudi,1,761,2,Semi-furnished,Yes,Yes,No,4,6,22600
+P0079,Bengaluru,Rajajinagar,4,2236,4,Furnished,Yes,No,Yes,4,5,53400
+P0080,Bengaluru,Sarjapur,1,435,1,Unfurnished,Yes,Yes,No,4,19,22100
+P0081,Mumbai,Thane,1,674,1,Semi-furnished,Yes,Yes,No,4,0,25900
+P0082,Mumbai,Kandivali,1,679,1,Furnished,Yes,Yes,Yes,11,1,29000
+P0083,Hyderabad,Gachibowli,3,1535,3,Semi-furnished,Yes,No,Yes,9,15,36100
+P0084,Bengaluru,JP Nagar,3,1681,3,Furnished,No,Yes,Yes,15,0,40500
+P0085,Chennai,OMR,1,687,1,Semi-furnished,No,Yes,No,4,4,23100
+P0086,Mumbai,Mira Road,1,396,2,Semi-furnished,No,Yes,Yes,1,19,14200
+P0087,Pune,Aundh,1,604,1,Furnished,No,Yes,Yes,6,19,23600
+P0088,Mumbai,Mira Road,3,1538,3,Semi-furnished,Yes,Yes,Yes,6,10,34900
+P0089,Mumbai,Kandivali,1,653,1,Semi-furnished,Yes,Yes,Yes,0,8,29200
+P0090,Hyderabad,Miyapur,3,1560,2,Unfurnished,Yes,Yes,Yes,0,12,24100
+P0091,Hyderabad,Kukatpally,4,2107,4,Semi-furnished,Yes,Yes,Yes,5,19,34100
+P0092,Mumbai,Thane,4,1959,4,Unfurnished,Yes,Yes,Yes,6,2,34500
+P0093,Chennai,OMR,1,654,1,Unfurnished,No,Yes,No,11,7,16000
+P0094,Bengaluru,Electronic City,3,1740,3,Furnished,Yes,No,Yes,6,6,32000
+P0095,Hyderabad,LB Nagar,2,975,2,Semi-furnished,No,No,Yes,8,13,20200
+P0096,Hyderabad,Madhapur,3,1564,2,Furnished,Yes,Yes,Yes,6,13,43000
+P0097,Hyderabad,Gachibowli,4,2239,3,Furnished,Yes,Yes,Yes,2,6,63700
+P0098,Hyderabad,Miyapur,2,1108,3,Semi-furnished,Yes,Yes,Yes,13,25,21600
+P0099,Pune,Kharadi,1,707,1,Unfurnished,Yes,Yes,No,10,16,21800
+P0100,Pune,Pimple Saudagar,3,1429,3,Semi-furnished,Yes,No,Yes,14,1,33900
+P0101,Hyderabad,Kondapur,2,1076,1,Furnished,Yes,Yes,Yes,4,17,26600
+P0102,Bengaluru,Yelahanka,2,1077,3,Semi-furnished,No,Yes,Yes,4,23,22100
+P0103,Chennai,Porur,3,1765,3,Semi-furnished,Yes,Yes,No,9,13,29000
+P0104,Bengaluru,Electronic City,2,1000,2,Semi-furnished,Yes,Yes,Yes,2,17,24500
+P0105,Hyderabad,Manikonda,1,589,1,Furnished,Yes,Yes,Yes,13,7,20800
+P0106,Hyderabad,Madhapur,3,1599,3,Semi-furnished,No,No,Yes,11,6,40000
+P0107,Bengaluru,JP Nagar,2,989,3,Unfurnished,Yes,No,Yes,5,11,27900
+P0108,Mumbai,Borivali,2,1133,2,Semi-furnished,Yes,Yes,No,15,24,30700
+P0109,Mumbai,Andheri,3,1563,3,Semi-furnished,Yes,Yes,Yes,10,7,55900
+P0110,Chennai,Anna Nagar,1,595,1,Furnished,Yes,Yes,Yes,7,20,29800
+P0111,Hyderabad,LB Nagar,1,622,1,Furnished,Yes,Yes,Yes,6,16,15400
+P0112,Mumbai,Goregaon,1,701,1,Unfurnished,No,Yes,Yes,11,21,29800
+P0113,Bengaluru,Hebbal,2,1145,2,Semi-furnished,No,No,Yes,1,2,33200
+P0114,Mumbai,Borivali,2,1123,2,Unfurnished,No,Yes,No,10,21,28300
+P0115,Bengaluru,HSR Layout,3,1517,3,Semi-furnished,No,Yes,No,14,2,41900
+P0116,Chennai,Tambaram,1,650,1,Semi-furnished,No,Yes,Yes,11,21,13100
+P0117,Hyderabad,Kukatpally,3,1518,4,Furnished,Yes,Yes,No,9,6,33000
+P0118,Bengaluru,Hebbal,2,771,2,Unfurnished,Yes,Yes,Yes,12,2,26500
+P0119,Hyderabad,Kukatpally,2,1165,3,Unfurnished,No,Yes,Yes,2,22,23100
+P0120,Mumbai,Powai,2,1006,1,Unfurnished,No,Yes,Yes,6,21,47700
+P0121,Hyderabad,Ameerpet,2,821,1,Unfurnished,Yes,Yes,No,5,14,19100
+P0122,Hyderabad,Miyapur,2,1152,2,Semi-furnished,Yes,Yes,Yes,9,23,21800
+P0123,Hyderabad,Manikonda,2,1170,3,Furnished,Yes,Yes,Yes,7,5,27900
+P0124,Hyderabad,Manikonda,1,591,1,Unfurnished,Yes,No,Yes,5,9,15500
+P0125,Bengaluru,HSR Layout,2,991,2,Furnished,No,Yes,Yes,0,2,30600
+P0126,Hyderabad,Miyapur,3,1704,4,Semi-furnished,No,Yes,Yes,0,8,26400
+P0127,Chennai,Sholinganallur,1,515,2,Semi-furnished,Yes,No,Yes,12,10,18400
+P0128,Hyderabad,LB Nagar,1,836,1,Furnished,Yes,Yes,Yes,7,11,18400
+P0129,Mumbai,Mulund,2,862,3,Semi-furnished,Yes,Yes,Yes,5,14,28700
+P0130,Bengaluru,Whitefield,1,592,1,Semi-furnished,Yes,Yes,Yes,12,19,24300
+P0131,Pune,Aundh,2,1121,3,Unfurnished,No,Yes,No,14,15,27800
+P0132,Hyderabad,Nizampet,2,1023,2,Semi-furnished,No,Yes,Yes,7,0,20600
+P0133,Bengaluru,Sarjapur,2,1148,3,Unfurnished,Yes,Yes,Yes,3,13,32000
+P0134,Mumbai,Chembur,1,534,2,Furnished,Yes,Yes,No,8,12,31300
+P0135,Mumbai,Chembur,2,716,2,Semi-furnished,Yes,No,No,1,7,34000
+P0136,Mumbai,Andheri,2,871,1,Semi-furnished,Yes,Yes,Yes,12,16,42200
+P0137,Bengaluru,Rajajinagar,1,635,1,Unfurnished,Yes,Yes,No,3,10,21300
+P0138,Mumbai,Navi Mumbai,2,1375,1,Semi-furnished,Yes,Yes,Yes,3,13,32300
+P0139,Mumbai,Goregaon,3,1659,2,Furnished,Yes,No,No,14,3,58100
+P0140,Pune,Aundh,2,989,1,Semi-furnished,Yes,Yes,Yes,2,25,29700
+P0141,Hyderabad,Ameerpet,4,2259,4,Furnished,No,No,No,9,21,33300
+P0142,Hyderabad,Nizampet,2,1071,2,Furnished,No,Yes,Yes,7,11,21600
+P0143,Bengaluru,Electronic City,1,519,1,Furnished,Yes,No,Yes,1,0,21300
+P0144,Hyderabad,Madhapur,1,628,2,Furnished,No,Yes,Yes,5,3,25900
+P0145,Hyderabad,Miyapur,3,1628,3,Semi-furnished,Yes,No,Yes,10,22,29000
+P0146,Bengaluru,Electronic City,2,1169,1,Furnished,Yes,Yes,Yes,6,4,32000
+P0147,Chennai,Porur,2,1160,2,Semi-furnished,Yes,No,Yes,13,2,19800
+P0148,Bengaluru,Whitefield,2,695,2,Semi-furnished,Yes,Yes,Yes,11,15,32300
+P0149,Chennai,Perungudi,4,2281,3,Furnished,Yes,Yes,No,11,16,47500
+P0150,Bengaluru,BTM Layout,3,1560,3,Unfurnished,No,Yes,No,11,9,33800
+P0151,Pune,Kharadi,3,1386,3,Unfurnished,No,Yes,Yes,5,16,25700
+P0152,Mumbai,Chembur,1,475,1,Unfurnished,Yes,Yes,Yes,3,22,25200
+P0153,Pune,Pimple Saudagar,2,885,1,Unfurnished,Yes,Yes,Yes,11,14,19200
+P0154,Hyderabad,Kondapur,3,1411,3,Furnished,Yes,No,Yes,5,9,39300
+P0155,Bengaluru,HSR Layout,2,1044,2,Unfurnished,Yes,Yes,Yes,11,7,27000
+P0156,Hyderabad,Ameerpet,3,1707,3,Semi-furnished,No,No,Yes,7,23,27900
+P0157,Pune,Kharadi,1,629,1,Semi-furnished,Yes,Yes,Yes,12,14,21100
+P0158,Hyderabad,Uppal,3,1347,3,Furnished,No,No,Yes,2,10,24200
+P0159,Chennai,Perungudi,2,953,3,Unfurnished,Yes,Yes,Yes,10,24,23500
+P0160,Pune,Hinjewadi,1,742,1,Furnished,Yes,No,Yes,4,17,21000
+P0161,Hyderabad,Nizampet,4,2119,4,Semi-furnished,Yes,Yes,No,9,20,29700
+P0162,Pune,Pimple Saudagar,1,773,1,Furnished,Yes,Yes,Yes,11,21,20800
+P0163,Bengaluru,HSR Layout,2,1163,2,Unfurnished,Yes,Yes,No,8,16,30200
+P0164,Mumbai,Thane,2,1078,2,Unfurnished,No,Yes,Yes,6,12,24100
+P0165,Hyderabad,Kondapur,2,1073,2,Furnished,No,Yes,Yes,1,6,31500
+P0166,Mumbai,Kandivali,2,836,2,Semi-furnished,Yes,Yes,Yes,6,20,33600
+P0167,Mumbai,Goregaon,3,1740,4,Unfurnished,No,Yes,Yes,8,19,43400
+P0168,Pune,Wakad,3,1666,4,Furnished,Yes,Yes,No,2,19,34800
+P0169,Hyderabad,Nizampet,2,1035,2,Semi-furnished,Yes,No,No,12,6,20700
+P0170,Chennai,Tambaram,1,696,1,Furnished,No,No,No,6,9,14900
+P0171,Bengaluru,Whitefield,1,676,2,Furnished,Yes,No,Yes,9,25,27900
+P0172,Bengaluru,Marathahalli,2,1168,2,Semi-furnished,No,Yes,Yes,14,18,28300
+P0173,Bengaluru,BTM Layout,2,985,1,Unfurnished,Yes,No,Yes,5,19,24000
+P0174,Mumbai,Navi Mumbai,3,1400,3,Semi-furnished,No,Yes,Yes,6,0,36000
+P0175,Pune,Wakad,3,1578,3,Semi-furnished,Yes,Yes,Yes,0,23,29400
+P0176,Bengaluru,Rajajinagar,1,528,1,Furnished,No,Yes,Yes,4,5,26200
+P0177,Hyderabad,Gachibowli,4,2235,3,Unfurnished,No,Yes,No,0,16,44400
+P0178,Chennai,OMR,3,1488,3,Unfurnished,Yes,Yes,No,12,6,30400
+P0179,Hyderabad,Uppal,2,1130,3,Furnished,Yes,Yes,Yes,12,5,21500
+P0180,Mumbai,Thane,2,1181,2,Semi-furnished,Yes,Yes,Yes,14,3,29600
+P0181,Chennai,Chromepet,1,523,1,Semi-furnished,Yes,Yes,Yes,13,19,13300
+P0182,Pune,Aundh,2,1184,2,Furnished,Yes,Yes,Yes,15,19,37400
+P0183,Bengaluru,Yelahanka,3,1632,3,Semi-furnished,No,Yes,Yes,6,5,26000
+P0184,Hyderabad,LB Nagar,3,1327,3,Unfurnished,Yes,Yes,No,15,4,21800
+P0185,Bengaluru,HSR Layout,2,1061,2,Unfurnished,No,Yes,No,7,22,24400
+P0186,Hyderabad,Uppal,2,1070,2,Semi-furnished,No,No,Yes,5,16,14500
+P0187,Mumbai,Borivali,2,944,2,Unfurnished,Yes,No,No,14,23,31000
+P0188,Hyderabad,Kukatpally,2,1119,2,Semi-furnished,Yes,Yes,No,12,8,22200
+P0189,Hyderabad,Kondapur,3,1392,2,Unfurnished,No,Yes,Yes,15,8,29100
+P0190,Chennai,Adyar,1,707,1,Semi-furnished,Yes,No,Yes,8,15,25400
+P0191,Bengaluru,HSR Layout,3,1584,2,Unfurnished,Yes,No,Yes,10,3,44000
+P0192,Chennai,Porur,2,922,2,Semi-furnished,Yes,Yes,Yes,11,5,22800
+P0193,Bengaluru,BTM Layout,1,409,1,Semi-furnished,Yes,Yes,No,3,18,21400
+P0194,Bengaluru,Yelahanka,2,1018,2,Unfurnished,Yes,Yes,Yes,2,21,19800
+P0195,Hyderabad,LB Nagar,1,724,2,Furnished,Yes,Yes,No,3,23,15300
+P0196,Chennai,Medavakkam,3,1692,2,Semi-furnished,Yes,Yes,Yes,10,19,23500
+P0197,Pune,Wakad,2,1043,3,Unfurnished,No,Yes,Yes,15,4,20700
+P0198,Bengaluru,Hebbal,3,1387,4,Furnished,Yes,No,Yes,9,16,36300
+P0199,Hyderabad,Kukatpally,4,2054,4,Unfurnished,No,Yes,Yes,6,12,31600
+P0200,Hyderabad,Ameerpet,3,1575,3,Furnished,Yes,No,Yes,3,3,34500
+P0201,Bengaluru,Marathahalli,1,561,1,Unfurnished,Yes,Yes,Yes,11,10,21000
+P0202,Hyderabad,Kondapur,2,889,1,Semi-furnished,Yes,Yes,Yes,5,11,26500
+P0203,Pune,Hinjewadi,2,955,2,Unfurnished,Yes,Yes,Yes,11,2,26200
+P0204,Mumbai,Borivali,2,1060,1,Unfurnished,No,Yes,No,15,25,27900
+P0205,Bengaluru,Rajajinagar,1,481,1,Furnished,Yes,Yes,No,8,8,21200
+P0206,Mumbai,Navi Mumbai,1,669,1,Semi-furnished,Yes,Yes,No,11,13,25300
+P0207,Hyderabad,Manikonda,3,1373,3,Unfurnished,No,Yes,Yes,14,25,24400
+P0208,Bengaluru,Electronic City,2,1138,1,Semi-furnished,Yes,Yes,Yes,8,9,26200
+P0209,Pune,Hadapsar,2,930,2,Semi-furnished,Yes,No,Yes,11,1,21000
+P0210,Hyderabad,Nizampet,3,1556,3,Furnished,No,Yes,No,6,18,23100
+P0211,Bengaluru,Hebbal,2,1012,1,Unfurnished,Yes,Yes,No,9,6,27500
+P0212,Hyderabad,Uppal,2,1056,2,Unfurnished,Yes,Yes,Yes,5,8,18500
+P0213,Hyderabad,Madhapur,3,1672,3,Furnished,Yes,Yes,Yes,0,20,44800
+P0214,Pune,Hadapsar,2,1061,3,Furnished,Yes,No,Yes,14,25,25900
+P0215,Hyderabad,Madhapur,1,616,1,Furnished,Yes,No,Yes,12,7,27700
+P0216,Hyderabad,LB Nagar,2,1108,2,Semi-furnished,No,Yes,No,14,11,20200
+P0217,Bengaluru,Whitefield,2,1046,2,Unfurnished,Yes,Yes,Yes,7,21,29000
+P0218,Mumbai,Andheri,4,2004,4,Unfurnished,Yes,Yes,No,4,15,55600
+P0219,Mumbai,Mira Road,2,963,1,Unfurnished,Yes,No,Yes,8,13,23000
+P0220,Chennai,Anna Nagar,3,1576,2,Unfurnished,Yes,Yes,No,7,11,35600
+P0221,Hyderabad,Uppal,2,1206,3,Semi-furnished,No,Yes,Yes,9,24,17600
+P0222,Bengaluru,HSR Layout,2,1014,2,Unfurnished,No,Yes,No,9,1,33600
+P0223,Chennai,Porur,2,826,2,Furnished,No,No,Yes,13,8,25600
+P0224,Chennai,OMR,1,530,1,Unfurnished,Yes,Yes,Yes,4,16,17300
+P0225,Bengaluru,Yelahanka,3,1560,3,Semi-furnished,No,Yes,No,14,20,29600
+P0226,Bengaluru,Rajajinagar,4,2255,4,Unfurnished,Yes,Yes,No,0,13,37800
+P0227,Mumbai,Kandivali,2,1060,2,Furnished,No,Yes,Yes,11,5,45400
+P0228,Chennai,OMR,1,495,1,Semi-furnished,Yes,Yes,No,11,19,17000
+P0229,Hyderabad,Miyapur,3,1382,4,Unfurnished,Yes,Yes,No,9,1,24600
+P0230,Pune,Aundh,3,1631,4,Semi-furnished,Yes,Yes,Yes,8,11,43700
+P0231,Mumbai,Goregaon,1,666,2,Unfurnished,Yes,Yes,Yes,1,19,24000
+P0232,Mumbai,Mulund,1,725,1,Unfurnished,Yes,No,Yes,1,5,23600
+P0233,Bengaluru,Sarjapur,2,1182,2,Unfurnished,Yes,Yes,No,13,9,32700
+P0234,Hyderabad,Gachibowli,1,794,1,Unfurnished,No,Yes,No,11,21,21400
+P0235,Hyderabad,Manikonda,3,1218,2,Semi-furnished,Yes,No,Yes,0,13,30500
+P0236,Hyderabad,Ameerpet,1,814,2,Furnished,No,Yes,Yes,13,10,26000
+P0237,Chennai,Tambaram,2,1186,2,Unfurnished,Yes,Yes,No,3,15,17400
+P0238,Pune,Aundh,2,1081,3,Unfurnished,Yes,Yes,No,4,1,32300
+P0239,Hyderabad,Manikonda,3,1303,3,Unfurnished,Yes,No,Yes,6,4,31200
+P0240,Chennai,Perungudi,3,1545,3,Furnished,No,Yes,Yes,11,7,44300
+P0241,Mumbai,Kandivali,4,2057,4,Semi-furnished,Yes,Yes,Yes,15,13,43500
+P0242,Mumbai,Chembur,1,636,1,Unfurnished,No,Yes,Yes,0,17,25600
+P0243,Pune,Hinjewadi,3,1366,4,Unfurnished,No,No,Yes,3,17,31100
+P0244,Pune,Kharadi,1,450,2,Semi-furnished,Yes,Yes,Yes,7,10,21100
+P0245,Chennai,Anna Nagar,3,1583,3,Furnished,Yes,Yes,Yes,12,2,50000
+P0246,Chennai,Sholinganallur,2,941,3,Semi-furnished,Yes,Yes,No,6,15,24000
+P0247,Bengaluru,JP Nagar,3,1326,3,Semi-furnished,Yes,Yes,Yes,6,5,41200
+P0248,Mumbai,Borivali,2,867,2,Unfurnished,No,Yes,No,12,20,25900
+P0249,Bengaluru,Electronic City,3,1558,2,Semi-furnished,Yes,Yes,No,10,12,28300
+P0250,Pune,Kothrud,3,1485,4,Unfurnished,No,No,Yes,12,16,35000
+P0251,Bengaluru,Sarjapur,1,498,1,Furnished,Yes,Yes,Yes,15,5,25900
+P0252,Chennai,Adyar,2,994,2,Unfurnished,No,No,No,4,16,21200
+P0253,Chennai,Chromepet,1,867,1,Semi-furnished,No,Yes,Yes,12,13,16100
+P0254,Bengaluru,Hebbal,2,1077,2,Semi-furnished,No,Yes,Yes,15,7,34600
+P0255,Bengaluru,Electronic City,4,2034,4,Semi-furnished,Yes,Yes,Yes,13,0,41500
+P0256,Chennai,Porur,2,1158,2,Semi-furnished,Yes,Yes,Yes,1,25,21300
+P0257,Chennai,Perungudi,3,1616,3,Semi-furnished,No,No,Yes,2,24,32300
+P0258,Pune,Kharadi,1,641,1,Semi-furnished,Yes,Yes,Yes,1,10,24100
+P0259,Mumbai,Chembur,1,545,1,Furnished,Yes,Yes,No,9,24,31300
+P0260,Chennai,Chromepet,3,1491,3,Unfurnished,Yes,Yes,Yes,0,9,22200
+P0261,Pune,Viman Nagar,3,1504,3,Semi-furnished,Yes,No,No,14,23,35500
+P0262,Mumbai,Borivali,3,1437,3,Semi-furnished,Yes,Yes,Yes,10,6,44600
+P0263,Bengaluru,Sarjapur,2,1095,3,Semi-furnished,Yes,Yes,No,6,5,35400
+P0264,Pune,Aundh,3,1669,3,Furnished,No,No,Yes,2,22,48500
+P0265,Bengaluru,Marathahalli,3,1451,4,Furnished,Yes,Yes,Yes,12,5,47900
+P0266,Bengaluru,Rajajinagar,2,942,2,Furnished,No,Yes,Yes,6,12,32500
+P0267,Bengaluru,Marathahalli,2,968,2,Semi-furnished,Yes,No,No,1,8,26800
+P0268,Mumbai,Navi Mumbai,2,1031,1,Semi-furnished,Yes,Yes,Yes,7,13,29800
+P0269,Bengaluru,Whitefield,4,2244,4,Unfurnished,Yes,No,Yes,10,13,45100
+P0270,Pune,Viman Nagar,2,1031,2,Unfurnished,Yes,Yes,No,1,6,23100
+P0271,Mumbai,Mira Road,2,979,2,Unfurnished,Yes,Yes,No,4,9,22300
+P0272,Hyderabad,Madhapur,3,1564,3,Semi-furnished,No,Yes,Yes,3,14,43400
+P0273,Hyderabad,Ameerpet,1,693,1,Semi-furnished,Yes,Yes,No,8,4,18300
+P0274,Bengaluru,BTM Layout,1,666,1,Semi-furnished,Yes,Yes,No,8,21,19800
+P0275,Mumbai,Powai,3,1664,3,Semi-furnished,Yes,Yes,No,9,2,56200
+P0276,Hyderabad,Ameerpet,2,1028,3,Furnished,No,Yes,No,3,23,25400
+P0277,Pune,Wagholi,2,1058,2,Unfurnished,Yes,Yes,Yes,1,16,19200
+P0278,Hyderabad,Uppal,2,1005,2,Furnished,Yes,No,Yes,7,19,17700
+P0279,Pune,Hinjewadi,2,1001,2,Semi-furnished,No,No,Yes,9,1,28300
+P0280,Hyderabad,Madhapur,2,1189,2,Unfurnished,Yes,Yes,No,3,18,29900
+P0281,Hyderabad,Kondapur,2,1179,2,Semi-furnished,No,Yes,Yes,9,1,28100
+P0282,Mumbai,Mira Road,2,984,2,Furnished,No,Yes,Yes,8,12,30900
+P0283,Pune,Kharadi,2,998,2,Semi-furnished,Yes,No,Yes,8,11,33700
+P0284,Hyderabad,Gachibowli,2,1096,2,Furnished,Yes,Yes,Yes,4,21,40100
+P0285,Pune,Baner,2,1182,3,Semi-furnished,Yes,Yes,Yes,3,8,31900
+P0286,Bengaluru,Sarjapur,2,932,1,Furnished,Yes,Yes,Yes,0,0,30200
+P0287,Hyderabad,Miyapur,2,985,2,Unfurnished,Yes,Yes,Yes,4,8,20800
+P0288,Hyderabad,Kondapur,3,1426,2,Unfurnished,Yes,No,Yes,10,15,37500
+P0289,Hyderabad,Gachibowli,1,530,2,Semi-furnished,Yes,No,Yes,6,25,22400
+P0290,Chennai,Tambaram,1,737,2,Semi-furnished,No,Yes,Yes,2,17,15200
+P0291,Hyderabad,Manikonda,3,1579,3,Semi-furnished,No,Yes,Yes,1,17,27700
+P0292,Chennai,Tambaram,2,1417,2,Semi-furnished,Yes,Yes,Yes,11,22,21100
+P0293,Bengaluru,JP Nagar,1,422,1,Unfurnished,No,Yes,No,15,4,19400
+P0294,Bengaluru,Electronic City,3,1686,3,Furnished,Yes,Yes,Yes,7,23,32000
+P0295,Bengaluru,Yelahanka,1,570,1,Furnished,Yes,Yes,Yes,14,14,22100
+P0296,Hyderabad,Miyapur,1,585,1,Semi-furnished,Yes,No,Yes,6,21,15600
+P0297,Pune,Baner,3,1281,3,Unfurnished,Yes,Yes,Yes,11,6,37800
+P0298,Chennai,Sholinganallur,2,972,1,Furnished,Yes,Yes,Yes,0,12,27800
+P0299,Hyderabad,Manikonda,1,776,2,Semi-furnished,Yes,Yes,Yes,6,20,18600
+P0300,Hyderabad,Gachibowli,3,1514,2,Furnished,No,Yes,Yes,14,18,47600
+P0301,Hyderabad,Ameerpet,2,1010,2,Semi-furnished,Yes,Yes,Yes,6,3,24300
+P0302,Mumbai,Andheri,2,1086,2,Unfurnished,Yes,Yes,No,2,18,46800
+P0303,Hyderabad,Gachibowli,2,1046,1,Furnished,No,Yes,No,3,25,29700
+P0304,Chennai,Perungudi,2,1039,3,Unfurnished,Yes,No,Yes,13,12,29200
+P0305,Hyderabad,Manikonda,2,1216,2,Semi-furnished,Yes,No,Yes,1,11,24000
+P0306,Hyderabad,Miyapur,2,1009,2,Furnished,No,Yes,No,0,23,20100
+P0307,Chennai,Velachery,2,1138,2,Unfurnished,No,No,No,8,8,22400
+P0308,Bengaluru,JP Nagar,3,1304,3,Furnished,Yes,Yes,Yes,5,10,37800
+P0309,Mumbai,Navi Mumbai,4,2132,3,Semi-furnished,No,Yes,Yes,7,4,50500
+P0310,Bengaluru,Yelahanka,3,1541,3,Semi-furnished,Yes,Yes,Yes,12,7,29500
+P0311,Hyderabad,Nizampet,2,1220,2,Unfurnished,Yes,Yes,Yes,9,17,17100
+P0312,Bengaluru,Marathahalli,1,612,2,Semi-furnished,No,No,Yes,1,20,21500
+P0313,Bengaluru,Hebbal,4,1998,3,Furnished,Yes,Yes,No,2,22,44100
+P0314,Hyderabad,Miyapur,2,1175,2,Unfurnished,Yes,Yes,Yes,12,23,20900
+P0315,Mumbai,Thane,1,766,2,Semi-furnished,No,Yes,Yes,8,1,24200
+P0316,Mumbai,Goregaon,3,1620,3,Semi-furnished,Yes,No,Yes,11,0,50100
+P0317,Mumbai,Chembur,2,952,2,Unfurnished,Yes,Yes,No,2,3,35200
+P0318,Hyderabad,LB Nagar,2,900,1,Semi-furnished,Yes,Yes,Yes,9,4,19800
+P0319,Pune,Kharadi,3,1594,4,Furnished,Yes,Yes,Yes,3,2,40900
+P0320,Bengaluru,Electronic City,3,1786,3,Unfurnished,No,Yes,Yes,13,7,28100
+P0321,Hyderabad,Ameerpet,3,1763,4,Unfurnished,No,Yes,Yes,4,16,26400
+P0322,Bengaluru,Marathahalli,2,875,1,Unfurnished,Yes,No,Yes,3,9,24000
+P0323,Mumbai,Mira Road,3,1439,3,Unfurnished,Yes,Yes,No,9,22,29100
+P0324,Mumbai,Kandivali,2,1125,2,Unfurnished,No,Yes,Yes,4,14,32100
+P0325,Hyderabad,Miyapur,1,607,1,Unfurnished,Yes,Yes,No,5,24,13500
+P0326,Mumbai,Borivali,2,1172,2,Semi-furnished,No,Yes,Yes,2,8,36800
+P0327,Chennai,OMR,2,1172,1,Unfurnished,Yes,Yes,Yes,0,2,28700
+P0328,Bengaluru,Yelahanka,2,1318,2,Semi-furnished,No,Yes,Yes,13,12,26100
+P0329,Mumbai,Powai,2,1123,2,Unfurnished,Yes,Yes,Yes,1,24,41200
+P0330,Chennai,Medavakkam,2,1159,2,Semi-furnished,Yes,Yes,Yes,5,0,23300
+P0331,Pune,Wakad,2,1154,3,Semi-furnished,No,Yes,Yes,1,24,24100
+P0332,Hyderabad,Kukatpally,2,944,2,Semi-furnished,No,Yes,Yes,3,8,20400
+P0333,Hyderabad,Miyapur,2,1012,1,Furnished,Yes,Yes,Yes,14,0,20200
+P0334,Hyderabad,Kukatpally,2,958,2,Semi-furnished,Yes,Yes,Yes,13,8,21000
+P0335,Chennai,Adyar,2,1001,2,Semi-furnished,Yes,Yes,Yes,0,23,27500
+P0336,Mumbai,Andheri,2,997,1,Unfurnished,No,Yes,No,0,7,49600
+P0337,Mumbai,Goregaon,1,528,1,Semi-furnished,No,Yes,Yes,14,3,34100
+P0338,Mumbai,Goregaon,3,1686,2,Unfurnished,Yes,Yes,Yes,13,1,50200
+P0339,Chennai,OMR,3,1469,4,Semi-furnished,Yes,Yes,Yes,12,17,33500
+P0340,Bengaluru,Hebbal,2,920,1,Semi-furnished,No,Yes,No,4,22,23300
+P0341,Chennai,Porur,1,714,1,Unfurnished,No,No,No,11,14,14100
+P0342,Mumbai,Powai,1,587,1,Unfurnished,Yes,Yes,Yes,5,6,33700
+P0343,Hyderabad,Manikonda,3,1516,3,Semi-furnished,No,Yes,No,0,17,27600
+P0344,Hyderabad,Kukatpally,4,2066,3,Furnished,No,Yes,No,4,11,35400
+P0345,Hyderabad,Gachibowli,3,1489,3,Semi-furnished,Yes,Yes,No,13,11,36500
+P0346,Chennai,OMR,2,1018,2,Furnished,No,No,Yes,4,11,31200
+P0347,Pune,Aundh,2,1250,2,Unfurnished,Yes,Yes,Yes,15,22,23600
+P0348,Hyderabad,Ameerpet,3,1557,4,Semi-furnished,No,Yes,Yes,6,0,30400
+P0349,Pune,Hinjewadi,2,1095,2,Semi-furnished,Yes,No,No,1,25,28100
+P0350,Mumbai,Mulund,2,1113,2,Semi-furnished,No,Yes,No,13,2,33100
+P0351,Bengaluru,Rajajinagar,1,610,1,Furnished,Yes,Yes,Yes,0,12,26400
+P0352,Pune,Baner,2,948,2,Unfurnished,Yes,No,Yes,8,23,23100
+P0353,Bengaluru,Yelahanka,2,1297,2,Unfurnished,No,No,Yes,4,8,22500
+P0354,Hyderabad,Kukatpally,2,1123,2,Semi-furnished,Yes,Yes,Yes,1,23,23800
+P0355,Mumbai,Borivali,3,1679,4,Furnished,Yes,Yes,Yes,3,7,45400
+P0356,Bengaluru,Hebbal,3,1544,3,Semi-furnished,Yes,Yes,No,10,10,43400
+P0357,Mumbai,Mulund,2,1247,3,Furnished,Yes,No,Yes,3,20,31700
+P0358,Hyderabad,Kondapur,3,1534,4,Furnished,Yes,Yes,Yes,0,13,42000
+P0359,Mumbai,Chembur,1,459,1,Unfurnished,Yes,Yes,Yes,8,15,25100
+P0360,Chennai,Chromepet,2,1092,2,Unfurnished,No,Yes,Yes,11,11,16500
+P0361,Chennai,Anna Nagar,3,1598,3,Semi-furnished,Yes,Yes,No,8,15,42800
+P0362,Chennai,Anna Nagar,3,1345,2,Furnished,Yes,Yes,Yes,1,21,37800
+P0363,Hyderabad,LB Nagar,2,1029,2,Unfurnished,No,Yes,Yes,14,8,19000
+P0364,Bengaluru,Sarjapur,1,641,1,Unfurnished,Yes,No,No,3,17,18600
+P0365,Bengaluru,HSR Layout,1,642,1,Semi-furnished,Yes,Yes,Yes,0,8,26200
+P0366,Mumbai,Borivali,2,1103,2,Unfurnished,No,Yes,Yes,11,12,35900
+P0367,Hyderabad,Ameerpet,4,2274,4,Semi-furnished,Yes,Yes,Yes,12,14,37400
+P0368,Bengaluru,Marathahalli,1,594,1,Semi-furnished,No,Yes,Yes,15,17,20700
+P0369,Hyderabad,LB Nagar,2,974,2,Semi-furnished,No,Yes,No,9,19,16200
+P0370,Pune,Kharadi,3,1692,3,Semi-furnished,Yes,Yes,No,2,11,43900
+P0371,Pune,Pimple Saudagar,2,1249,3,Furnished,No,No,Yes,10,15,27600
+P0372,Mumbai,Navi Mumbai,3,1580,3,Semi-furnished,Yes,Yes,No,12,13,47100
+P0373,Pune,Baner,3,1598,3,Unfurnished,Yes,Yes,Yes,2,19,32100
+P0374,Bengaluru,BTM Layout,2,1113,2,Unfurnished,No,Yes,Yes,5,6,28400
+P0375,Pune,Pimple Saudagar,2,1117,2,Semi-furnished,No,No,Yes,10,21,24400
+P0376,Bengaluru,BTM Layout,1,639,1,Furnished,Yes,No,No,6,5,24800
+P0377,Mumbai,Thane,1,543,2,Semi-furnished,Yes,Yes,Yes,13,3,27100
+P0378,Chennai,Chromepet,3,1630,3,Unfurnished,Yes,Yes,Yes,8,4,25000
+P0379,Hyderabad,Kondapur,2,1133,2,Furnished,Yes,Yes,Yes,3,1,35600
+P0380,Bengaluru,Rajajinagar,2,1134,2,Furnished,No,Yes,Yes,8,0,38700
+P0381,Chennai,Tambaram,2,959,2,Semi-furnished,Yes,Yes,Yes,9,12,19400
+P0382,Bengaluru,JP Nagar,1,574,1,Unfurnished,No,Yes,Yes,1,15,18900
+P0383,Pune,Wagholi,2,996,2,Semi-furnished,Yes,Yes,Yes,7,15,20200
+P0384,Pune,Wakad,3,1497,3,Semi-furnished,Yes,Yes,Yes,3,24,27900
+P0385,Chennai,Velachery,2,1095,2,Semi-furnished,Yes,Yes,Yes,9,25,24300
+P0386,Hyderabad,Miyapur,1,592,2,Semi-furnished,No,Yes,Yes,4,25,15400
+P0387,Mumbai,Andheri,3,1544,4,Unfurnished,No,Yes,Yes,13,24,35600
+P0388,Bengaluru,Whitefield,1,698,1,Unfurnished,No,Yes,Yes,1,9,22400
+P0389,Pune,Hadapsar,2,1237,3,Semi-furnished,Yes,No,Yes,8,10,24700
+P0390,Bengaluru,Rajajinagar,2,1078,2,Unfurnished,No,Yes,No,1,5,29500
+P0391,Chennai,Medavakkam,1,611,2,Semi-furnished,Yes,Yes,Yes,9,12,16100
+P0392,Bengaluru,Marathahalli,2,1153,2,Unfurnished,Yes,Yes,Yes,13,4,29900
+P0393,Hyderabad,Uppal,3,1501,2,Semi-furnished,No,No,No,1,1,19500
+P0394,Mumbai,Thane,1,687,2,Unfurnished,Yes,Yes,Yes,14,8,21500
+P0395,Bengaluru,Yelahanka,2,1088,1,Furnished,Yes,Yes,Yes,9,1,31400
+P0396,Hyderabad,LB Nagar,2,1000,1,Unfurnished,Yes,Yes,Yes,0,9,15700
+P0397,Hyderabad,Miyapur,4,2314,4,Furnished,Yes,Yes,Yes,0,6,38500
+P0398,Hyderabad,Manikonda,2,924,2,Semi-furnished,Yes,No,Yes,4,13,20400
+P0399,Bengaluru,JP Nagar,1,571,1,Unfurnished,Yes,No,Yes,6,14,20900
+P0400,Hyderabad,Manikonda,1,479,1,Unfurnished,Yes,Yes,No,11,20,17000
+P0401,Chennai,Perungudi,2,1106,2,Semi-furnished,Yes,Yes,Yes,12,3,30500
+P0402,Bengaluru,Sarjapur,2,1206,3,Semi-furnished,No,Yes,No,12,12,31900
+P0403,Hyderabad,Gachibowli,2,809,2,Furnished,No,Yes,Yes,10,21,35000
+P0404,Hyderabad,Gachibowli,2,953,3,Furnished,No,Yes,Yes,3,3,36300
+P0405,Hyderabad,Uppal,3,1585,3,Semi-furnished,Yes,Yes,Yes,1,0,24800
+P0406,Chennai,OMR,1,575,1,Semi-furnished,Yes,Yes,Yes,7,14,18100
+P0407,Chennai,Velachery,1,568,1,Unfurnished,No,No,Yes,2,5,18200
+P0408,Chennai,Porur,2,1013,2,Unfurnished,No,Yes,Yes,5,23,18500
+P0409,Pune,Hinjewadi,3,1536,3,Unfurnished,No,Yes,Yes,5,19,30500
+P0410,Chennai,Anna Nagar,2,934,3,Furnished,No,No,Yes,6,25,30500
+P0411,Bengaluru,Sarjapur,3,1569,3,Semi-furnished,Yes,Yes,Yes,2,13,38000
+P0412,Bengaluru,Whitefield,3,1532,4,Semi-furnished,Yes,Yes,Yes,8,12,40200
+P0413,Hyderabad,Kukatpally,2,1095,2,Unfurnished,Yes,Yes,Yes,11,15,20900
+P0414,Mumbai,Andheri,2,974,1,Semi-furnished,Yes,No,Yes,2,16,33200
+P0415,Hyderabad,Nizampet,2,1219,2,Furnished,No,No,Yes,11,20,20900
+P0416,Chennai,Chromepet,2,1005,3,Semi-furnished,Yes,Yes,Yes,7,23,19900
+P0417,Hyderabad,Nizampet,1,507,1,Unfurnished,No,Yes,No,14,7,12500
+P0418,Hyderabad,Kukatpally,1,872,2,Unfurnished,No,Yes,Yes,0,19,16700
+P0419,Hyderabad,LB Nagar,2,1115,1,Semi-furnished,Yes,Yes,Yes,8,14,18200
+P0420,Chennai,Anna Nagar,4,2142,3,Unfurnished,Yes,Yes,Yes,13,5,43600
+P0421,Chennai,Adyar,2,1041,1,Furnished,Yes,Yes,No,11,1,36800
+P0422,Bengaluru,Sarjapur,2,1084,3,Furnished,No,Yes,Yes,8,18,33700
+P0423,Mumbai,Borivali,1,695,1,Unfurnished,Yes,Yes,Yes,0,22,27600
+P0424,Hyderabad,Ameerpet,4,2163,4,Furnished,No,Yes,No,14,17,39000
+P0425,Bengaluru,BTM Layout,3,1558,4,Furnished,Yes,No,No,1,5,41900
+P0426,Bengaluru,Rajajinagar,2,1194,3,Unfurnished,Yes,Yes,Yes,0,23,27500
+P0427,Mumbai,Mira Road,4,2220,4,Unfurnished,Yes,Yes,Yes,8,21,35100
+P0428,Bengaluru,Electronic City,2,952,2,Semi-furnished,No,No,Yes,11,0,23500
+P0429,Chennai,Porur,3,1554,3,Semi-furnished,No,Yes,No,4,0,31100
+P0430,Mumbai,Mulund,3,1503,3,Furnished,Yes,Yes,Yes,13,5,45900
+P0431,Hyderabad,Kukatpally,3,1658,3,Unfurnished,No,Yes,Yes,0,21,26700
+P0432,Hyderabad,Nizampet,2,1126,1,Unfurnished,Yes,Yes,Yes,8,18,16900
+P0433,Pune,Hadapsar,2,1110,3,Unfurnished,Yes,Yes,Yes,7,23,18000
+P0434,Mumbai,Kandivali,2,1184,2,Unfurnished,Yes,Yes,No,15,19,28200
+P0435,Bengaluru,JP Nagar,1,554,1,Unfurnished,Yes,Yes,Yes,15,15,20800
+P0436,Pune,Kothrud,3,1641,2,Semi-furnished,Yes,Yes,Yes,1,21,38200
+P0437,Bengaluru,Hebbal,3,1464,2,Unfurnished,No,Yes,Yes,0,9,31100
+P0438,Hyderabad,Kondapur,1,618,1,Furnished,No,Yes,Yes,12,12,21600
+P0439,Mumbai,Powai,3,1581,3,Semi-furnished,Yes,Yes,Yes,10,6,61200
+P0440,Hyderabad,Madhapur,2,1123,1,Unfurnished,Yes,Yes,Yes,4,9,25400
+P0441,Hyderabad,Miyapur,1,775,1,Furnished,No,Yes,Yes,0,14,20600
+P0442,Hyderabad,Gachibowli,2,1068,2,Unfurnished,No,No,Yes,14,11,28700
+P0443,Bengaluru,Marathahalli,1,542,1,Furnished,No,Yes,Yes,3,8,25000
+P0444,Chennai,Anna Nagar,3,1651,2,Semi-furnished,Yes,No,Yes,13,3,41600
+P0445,Chennai,Sholinganallur,2,1103,3,Unfurnished,Yes,Yes,Yes,1,17,22400
+P0446,Hyderabad,LB Nagar,4,1918,4,Semi-furnished,No,Yes,No,9,7,30000
+P0447,Hyderabad,Uppal,2,1015,2,Furnished,No,Yes,Yes,0,9,18400
+P0448,Bengaluru,Marathahalli,3,1557,4,Semi-furnished,Yes,Yes,Yes,7,10,35700
+P0449,Hyderabad,Gachibowli,2,986,2,Semi-furnished,No,Yes,Yes,3,7,33300
+P0450,Hyderabad,LB Nagar,2,1198,2,Semi-furnished,No,No,No,0,14,16400
+P0451,Pune,Pimple Saudagar,2,1070,2,Unfurnished,No,Yes,Yes,1,2,24100
+P0452,Mumbai,Chembur,2,1151,1,Unfurnished,No,Yes,Yes,8,7,27200
+P0453,Hyderabad,Miyapur,2,920,2,Semi-furnished,Yes,Yes,Yes,2,19,19000
+P0454,Pune,Kharadi,3,1846,2,Unfurnished,Yes,No,Yes,9,17,36300
+P0455,Hyderabad,LB Nagar,2,1114,2,Furnished,Yes,Yes,No,13,4,21300
+P0456,Hyderabad,Manikonda,1,711,1,Furnished,No,No,Yes,8,19,20100
+P0457,Mumbai,Andheri,3,1473,3,Semi-furnished,No,Yes,Yes,2,25,44700
+P0458,Hyderabad,Nizampet,2,885,2,Furnished,No,Yes,Yes,11,8,22900
+P0459,Hyderabad,Uppal,4,2292,3,Unfurnished,No,Yes,Yes,8,7,27700
+P0460,Chennai,Chromepet,2,1164,2,Furnished,Yes,No,Yes,10,16,23700
+P0461,Bengaluru,BTM Layout,2,1058,1,Semi-furnished,Yes,Yes,Yes,15,1,33900
+P0462,Pune,Wakad,2,870,1,Unfurnished,Yes,Yes,Yes,9,25,22300
+P0463,Hyderabad,Uppal,2,933,2,Furnished,Yes,Yes,Yes,12,22,20000
+P0464,Hyderabad,Nizampet,1,567,1,Furnished,Yes,Yes,Yes,1,10,17600
+P0465,Bengaluru,HSR Layout,2,1127,3,Unfurnished,Yes,Yes,Yes,10,3,25100
+P0466,Hyderabad,Uppal,3,1442,2,Unfurnished,No,Yes,No,5,9,21200
+P0467,Bengaluru,BTM Layout,3,1442,4,Unfurnished,No,No,Yes,6,17,30900
+P0468,Bengaluru,Marathahalli,3,1610,3,Semi-furnished,Yes,Yes,Yes,13,7,44200
+P0469,Bengaluru,BTM Layout,2,1093,1,Unfurnished,Yes,No,Yes,1,5,31100
+P0470,Chennai,Velachery,1,716,1,Semi-furnished,Yes,Yes,Yes,12,8,20300
+P0471,Hyderabad,Kukatpally,2,970,2,Furnished,Yes,Yes,No,6,19,24900
+P0472,Hyderabad,Gachibowli,2,1151,1,Unfurnished,No,Yes,Yes,3,0,28000
+P0473,Chennai,Anna Nagar,1,508,2,Semi-furnished,Yes,Yes,No,3,14,21700
+P0474,Mumbai,Powai,3,1547,2,Semi-furnished,No,Yes,Yes,10,7,57200
+P0475,Chennai,Medavakkam,3,1496,3,Semi-furnished,Yes,Yes,Yes,12,1,24700
+P0476,Hyderabad,Uppal,2,966,2,Furnished,No,Yes,No,15,22,17700
+P0477,Pune,Kharadi,2,1116,1,Unfurnished,Yes,No,Yes,3,4,26100
+P0478,Bengaluru,Yelahanka,3,1475,4,Unfurnished,Yes,Yes,No,15,18,25900
+P0479,Chennai,OMR,2,1081,2,Semi-furnished,Yes,No,Yes,0,0,30600
+P0480,Bengaluru,Rajajinagar,2,832,2,Unfurnished,No,Yes,Yes,4,10,22300
+P0481,Bengaluru,Sarjapur,3,1683,3,Unfurnished,No,Yes,Yes,10,21,35800
+P0482,Hyderabad,Manikonda,1,643,1,Semi-furnished,Yes,Yes,Yes,0,7,19700
+P0483,Chennai,OMR,3,1819,2,Semi-furnished,No,Yes,Yes,2,24,36000
+P0484,Chennai,Perungudi,2,1037,1,Furnished,Yes,Yes,Yes,14,2,29400
+P0485,Hyderabad,Madhapur,2,1110,2,Unfurnished,No,Yes,Yes,4,14,25700
+P0486,Pune,Kharadi,2,1086,2,Semi-furnished,Yes,Yes,No,2,21,25100
+P0487,Pune,Pimple Saudagar,4,2320,4,Unfurnished,Yes,Yes,Yes,3,12,32200
+P0488,Bengaluru,Yelahanka,3,1697,4,Unfurnished,Yes,No,No,15,14,28000
+P0489,Hyderabad,Madhapur,1,350,1,Semi-furnished,Yes,No,Yes,1,21,20600
+P0490,Mumbai,Thane,2,1099,2,Unfurnished,No,Yes,Yes,13,5,34000
+P0491,Pune,Kharadi,3,1558,3,Furnished,Yes,Yes,Yes,12,9,51200
+P0492,Chennai,Chromepet,3,1493,2,Semi-furnished,No,Yes,No,0,15,21600
+P0493,Chennai,Perungudi,2,892,2,Unfurnished,No,Yes,Yes,6,22,18500
+P0494,Bengaluru,Yelahanka,1,672,1,Semi-furnished,Yes,Yes,Yes,0,9,20700
+P0495,Hyderabad,LB Nagar,2,1011,2,Unfurnished,No,Yes,Yes,0,12,14700
+P0496,Pune,Kharadi,3,1358,4,Unfurnished,Yes,Yes,Yes,9,16,30700
+P0497,Mumbai,Navi Mumbai,1,507,1,Semi-furnished,Yes,Yes,Yes,14,4,29500
+P0498,Bengaluru,Hebbal,1,585,1,Furnished,Yes,Yes,Yes,10,20,26800
+P0499,Pune,Pimple Saudagar,2,1117,2,Unfurnished,No,Yes,Yes,13,13,24000
+P0500,Chennai,Sholinganallur,3,1300,3,Furnished,Yes,Yes,Yes,12,11,38600
+
