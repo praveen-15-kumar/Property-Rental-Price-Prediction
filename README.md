@@ -101,7 +101,7 @@ A Flask-based web application was developed to make the trained Machine Learning
 **Step 1: Clone the repository**
 
 ```bash
-git clone https://github.com/user-name/Property-Rental-Price-Prediction.git
+git clone https://github.com/praveen-15-kumar/Property-Rental-Price-Prediction.git
 ```
 
 **Step 2: Open the project folder**
