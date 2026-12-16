@@ -173,6 +173,3 @@ Property-Rental-Price-Prediction/
 
 GitHub: https://github.com/praveen-15-kumar
 
----
-
-⭐ If you find this project useful, feel free to explore the repository!
