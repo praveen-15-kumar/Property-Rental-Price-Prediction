@@ -166,10 +166,4 @@ Property-Rental-Price-Prediction/
 - Deploy the application online.
 - Provide location-based rental price insights.
 
-## 👨‍💻 Author
-
-**Praveen Kumar**
-
-
-GitHub: https://github.com/praveen-15-kumar
 
