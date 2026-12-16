@@ -1,4 +1,5 @@
 # %%
+import joblib
 import pandas as pd
 import numpy as np 
 import matplotlib.pyplot as plt 
@@ -211,6 +212,10 @@ model_lr = Pipeline([
 model_lr.fit(X_train, y_train)
 
 print("Linear Regression Model Trained Successfully!")
+
+joblib.dump(model_lr, "rental_model.pkl")
+
+print("Model saved successfully!")
 # %%
 # Prediction
 
